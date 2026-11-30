@@ -1,0 +1,292 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "language": "Taal",
+    "admin": "Personeel",
+    "care": "Dierenzorg",
+    "team": "Onze dierenartsen",
+    "appointment": "Bezoek aanvragen",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacyverklaring (plaatshouder)",
+    "demo": "Pootjes is een portfolio-demo. Dierenartsen, adviezen en schema's zijn fictief en geen vervanging van echt dierenartsadvies."
+  },
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "home": "Terug naar home"
+  },
+  "login": {
+    "title": "Personeel inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "invalid": "Verkeerd e-mailadres of wachtwoord.",
+    "demoHint": "Demo-accounts: owner@vetshow.demo of reception@vetshow.demo, wachtwoord demo1234"
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "name": "Je naam",
+    "email": "E-mail",
+    "topic": "Onderwerp",
+    "body": "Je bericht",
+    "bodyHint": "Minstens 10 tekens.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bericht versturen",
+    "submitting": "Bezig met verzenden…",
+    "privacy": "We bewaren je naam, e-mail en bericht enkel om je te antwoorden.",
+    "thanksTitle": "Bedankt!",
+    "thanks": "Je bericht is binnen. We antwoorden binnen twee werkdagen.",
+    "lead": "Vragen over voeding, opvang of een dier dat we niet vermelden. Voor een ziek dier gebruik je de symptoomcheck of bel je de noodlijn."
+  },
+  "conterr": {
+    "INVALID": "Controleer het formulier: een naam, een geldig e-mailadres, een onderwerp en een bericht van minstens 10 tekens.",
+    "SPAM": "Je bericht lijkt spam en werd niet verstuurd.",
+    "TOO_MANY": "Te veel berichten van dit e-mailadres vandaag.",
+    "generic": "Er ging iets mis. Probeer het opnieuw."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "messages": "Berichten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden",
+      "requests": "Aanvragen",
+      "vets": "Dierenartsen"
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina.",
+    "done": "Opgeslagen.",
+    "save": "Opslaan",
+    "create": "Maken",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "open": "Openen",
+    "empty": "Hier staat nog niets.",
+    "ms": {
+      "title": "Berichten",
+      "markHandled": "Markeer afgehandeld",
+      "reopen": "Heropenen"
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis"
+    },
+    "errors": {
+      "INVALID": "Controleer de invoer.",
+      "NOT_FOUND": "Dat item bestaat niet.",
+      "DUPLICATE": "Dat bestaat al.",
+      "SPAM": "Afgewezen als spam.",
+      "TOO_MANY": "Te veel aanvragen.",
+      "BAD_STATE": "Dat is niet mogelijk in de huidige toestand.",
+      "FORBIDDEN": "Dat mag je niet doen."
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "new": "Nieuwe aanvragen",
+      "contacted": "Gecontacteerd",
+      "booked": "Ingepland",
+      "vets": "Actieve dierenartsen"
+    },
+    "rq": {
+      "title": "Bezoekaanvragen",
+      "statusLabel": "Status",
+      "status": {
+        "NEW": "Nieuw",
+        "CONTACTED": "Gecontacteerd",
+        "BOOKED": "Ingepland",
+        "DECLINED": "Geweigerd"
+      },
+      "to": {
+        "CONTACTED": "Markeer als gecontacteerd",
+        "BOOKED": "Markeer als ingepland",
+        "DECLINED": "Weigeren"
+      },
+      "any": "eender welke dierenarts",
+      "pet": "Dier",
+      "triage": "Symptoomcheck"
+    },
+    "vt": {
+      "title": "Dierenartsen",
+      "new": "Dierenarts toevoegen",
+      "name": "Naam",
+      "roleEn": "Functie (Engels)",
+      "roleNl": "Functie (Nederlands)",
+      "roleFr": "Functie (Frans)",
+      "bioEn": "Bio (Engels)",
+      "bioNl": "Bio (Nederlands)",
+      "bioFr": "Bio (Frans)",
+      "species": "Behandelt",
+      "weekdays": "Werkt op",
+      "active": "Werkt hier"
+    }
+  },
+  "meta": {
+    "homeTitle": "Pootjes Dierenkliniek Leuven – nu open?",
+    "homeDesc": "Demo-dierenkliniek: zie of we open zijn, check hoe dringend de klachten van je dier zijn, plan de vaccinaties en vraag een bezoek aan.",
+    "careTitle": "Symptoomcheck en vaccinatieplan – Pootjes",
+    "careDesc": "Hoe dringend is het? En wanneer is de volgende vaccinatie van je dier?",
+    "teamTitle": "Onze dierenartsen – Pootjes",
+    "teamDesc": "De dierenartsen, de dieren die ze behandelen en hun werkdagen.",
+    "appointmentTitle": "Een bezoek aanvragen – Pootjes",
+    "appointmentDesc": "Vertel ons over je dier en kies een dag; de receptie bevestigt."
+  },
+  "demoBanner": "Demowebsite – fictieve kliniek. Aanvragen zijn gratis in deze demo en het noodnummer is niet echt.",
+  "privacy": {
+    "title": "Privacyverklaring (plaatshouder)",
+    "p1": "Dit is een demowebsite. Vervang deze tekst door je echte privacyverklaring voordat je live gaat.",
+    "p2": "Een bezoekaanvraag bewaart je naam, e-mail, telefoon, de naam, soort en geboortedatum van je dier en de aangevinkte symptomen, enkel zodat de receptie kan antwoorden. Demogegevens worden gewist wanneer de demo wordt gereset.",
+    "p3": "Er worden geen cookies voor tracking gebruikt en er worden geen betaalgegevens verzameld."
+  },
+  "day": {
+    "1": "Maandag",
+    "2": "Dinsdag",
+    "3": "Woensdag",
+    "4": "Donderdag",
+    "5": "Vrijdag",
+    "6": "Zaterdag",
+    "7": "Zondag"
+  },
+  "open": {
+    "now": "Nu open",
+    "until": "tot {time}",
+    "closed": "Consultaties nu gesloten",
+    "next": "Opent {when}",
+    "today": "vandaag om {time}",
+    "on": "{day} om {time}",
+    "hoursTitle": "Consultatie-uren",
+    "hoursMonFri": "Maandag tot vrijdag: 08:00–12:00 en 13:00–19:00",
+    "hoursSat": "Zaterdag: 09:00–16:00",
+    "hoursClosed": "Gesloten op zondag en feestdagen. De noodlijn is altijd open."
+  },
+  "emergency": {
+    "title": "Noodlijn, 24 uur per dag",
+    "number": "+32 15 55 01 01",
+    "text": "Bel voor je rijdt: we bereiden het team voor en zeggen wat je onderweg moet doen."
+  },
+  "home": {
+    "kicker": "Dierenkliniek · Leuven",
+    "title": "Is het dringend? We helpen je kiezen.",
+    "lead": "Vink de symptomen van je dier aan en zie hoe dringend ze zijn, plan de vaccinaties vanaf de geboortedatum en vraag een bezoek aan op een dag dat de juiste dierenarts werkt.",
+    "cta": "Bezoek aanvragen",
+    "ctaCare": "Symptoomcheck",
+    "speciesTitle": "Wie we behandelen",
+    "teamTitle": "Onze dierenartsen"
+  },
+  "care": {
+    "title": "Dierenzorg",
+    "lead": "Hulpmiddelen op basis van fictieve demoregels. Ze vervangen nooit een dierenarts.",
+    "species": "Soort",
+    "symptomTitle": "Hoe dringend is het?",
+    "symptoms": "Wat merk je op?",
+    "birth": "Geboortedatum (optioneel)",
+    "score": "Totaal: {n}",
+    "callNow": "Bel nu de noodlijn.",
+    "vaccineTitle": "Vaccinatieplan",
+    "vaccineBirth": "Geboortedatum",
+    "last": "Datum van de laatste prik (optioneel)",
+    "noPlan": "Vogels en reptielen hebben geen routinevaccins. Vraag een dierenarts naar controles.",
+    "invalidDate": "Vul een geldige geboortedatum in het verleden in.",
+    "book": "Bezoek aanvragen"
+  },
+  "cstate": {
+    "DONE": "Gedaan",
+    "OVERDUE": "Te laat",
+    "UPCOMING": "Komt eraan"
+  },
+  "tm": {
+    "title": "Onze dierenartsen",
+    "lead": "Elke dierenarts werkt op vaste dagen en behandelt bepaalde dieren. Kies er een bij je aanvraag, of laat de receptie kiezen.",
+    "days": "Werkt op",
+    "treats": "Behandelt"
+  },
+  "ap": {
+    "title": "Een bezoek aanvragen",
+    "lead": "Dit is een aanvraag: de receptie bevestigt het uur telefonisch of per e-mail. Bij een noodgeval bel je de noodlijn.",
+    "species": "Soort",
+    "petName": "Naam van je dier",
+    "petBirth": "Geboortedatum (optioneel)",
+    "reason": "Reden van het bezoek",
+    "symptoms": "Iets hiervan? (optioneel)",
+    "vet": "Dierenarts",
+    "anyVet": "Eender welke dierenarts die dit dier behandelt",
+    "date": "Dag",
+    "dateNote": "Vanaf morgen, tot 45 dagen. Gesloten op zondag en feestdagen.",
+    "part": "Dagdeel",
+    "MORNING": "Voormiddag",
+    "AFTERNOON": "Namiddag",
+    "note": "Nog iets? (optioneel)",
+    "owner": "Je naam",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "submit": "Aanvraag versturen",
+    "submitting": "Versturen…",
+    "privacy": "We gebruiken je gegevens enkel om op deze aanvraag te antwoorden.",
+    "hp": "Laat dit veld leeg",
+    "emergencyBlock": "Deze tekens wijzen op een noodgeval. Bel de noodlijn in plaats van online te boeken.",
+    "thanksTitle": "Aanvraag ontvangen",
+    "thanksText": "Bedankt. De receptie bevestigt het bezoek telefonisch of per e-mail."
+  },
+  "aperr": {
+    "INVALID": "Controleer het formulier: soort, naam van je dier, reden, dag, je naam, e-mail en telefoon.",
+    "EMERGENCY": "Deze tekens wijzen op een noodgeval: bel nu de noodlijn. Dit kunnen we niet online boeken.",
+    "NO_VET_FOR_SPECIES": "We hebben momenteel geen dierenarts voor dit dier. Bel ons.",
+    "VET_DOES_NOT_TREAT": "Die dierenarts behandelt dit dier niet.",
+    "BAD_DAY_FOR_VET": "Die dierenarts werkt die dag niet. Kies een andere dag of laat de receptie kiezen.",
+    "BAD_DATE": "Geen enkele dierenarts voor dit dier werkt die dag, of het is te vroeg, te ver vooruit of een gesloten dag.",
+    "DUPLICATE": "Er is al een openstaande aanvraag voor dit dier. De receptie neemt contact op.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "TOO_MANY": "Te veel aanvragen van dit e-mailadres vandaag. Probeer morgen opnieuw.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  },
+  "sp": {
+    "DOG": "Hond",
+    "CAT": "Kat",
+    "RABBIT": "Konijn",
+    "BIRD": "Vogel",
+    "REPTILE": "Reptiel"
+  },
+  "reason": {
+    "CHECKUP": "Controle",
+    "VACCINATION": "Vaccinatie",
+    "ILLNESS": "Mijn dier lijkt ziek",
+    "SURGERY": "Operatie of steriliseren",
+    "OTHER": "Iets anders"
+  },
+  "sym": {
+    "BREATHING": "Moeite met ademhalen",
+    "COLLAPSE": "Ingestort of bewusteloos",
+    "SEIZURE": "Epileptische aanval of stuipen",
+    "BLEEDING": "Hevig bloeden",
+    "POISON": "Heeft mogelijk gif of chocolade gegeten",
+    "TRAUMA": "Aangereden of zware val",
+    "BLOAT": "Opgezwollen, harde buik (honden)",
+    "STRAINING": "Persen om te plassen, weinig of geen urine (katten)",
+    "RABBIT_NOT_EATING": "Meer dan 12 uur niet eten (konijnen)",
+    "VOMITING": "Herhaaldelijk braken",
+    "DIARRHEA": "Diarree",
+    "LETHARGY": "Ongewoon moe of verstopt",
+    "NOT_EATING": "Een dag niet gegeten",
+    "LIMPING": "Kreupel",
+    "COUGH": "Hoesten",
+    "EYE": "Rood of tranend oog",
+    "ITCHING": "Jeuk of krabben",
+    "EAR": "Hoofdschudden of stinkende oren",
+    "LUMP": "Een nieuwe bult"
+  },
+  "vac": {
+    "PUPPY_1": "Eerste puppyprik",
+    "PUPPY_2": "Tweede puppyprik",
+    "PUPPY_3": "Derde puppyprik",
+    "KITTEN_1": "Eerste kittenprik",
+    "KITTEN_2": "Tweede kittenprik",
+    "FIRST": "Eerste konijnenprik (myxomatose en RHD)",
+    "BOOSTER_1Y": "Herhaling op één jaar",
+    "ANNUAL": "Jaarlijkse herhaling"
+  },
+  "adv": {
+    "EMERGENCY": "Noodgeval: bel nu of kom langs",
+    "SAME_DAY": "Ga vandaag naar de dierenarts",
+    "VISIT": "Maak de komende dagen een afspraak",
+    "ROUTINE": "Meld het bij het volgende gewone bezoek",
+    "NONE": "Geen symptomen gekozen"
+  }
+}

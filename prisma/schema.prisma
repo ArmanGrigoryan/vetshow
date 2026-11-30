@@ -1,0 +1,92 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---- Shell models (keep): users, contact messages, activity log. Add the domain models below and extend Role if needed. ----
+enum Role {
+  OWNER
+  STAFF
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  role         Role     @default(STAFF)
+  createdAt    DateTime @default(now())
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  messageNo Int      @unique @default(autoincrement())
+  name      String
+  email     String
+  topic     String
+  body      String
+  handled   Boolean  @default(false)
+  locale    String   @default("en")
+  createdAt DateTime @default(now())
+}
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  actor     String
+  action    String
+  entity    String
+  entityId  String?
+  detail    String?
+  createdAt DateTime @default(now())
+}
+
+// ---- Veterinary clinic domain ----
+enum RequestStatus {
+  NEW
+  CONTACTED
+  BOOKED
+  DECLINED
+}
+
+model Vet {
+  id       String    @id @default(cuid())
+  name     String
+  roleEn   String
+  roleNl   String
+  roleFr   String
+  bioEn    String
+  bioNl    String
+  bioFr    String
+  species  String[]
+  weekdays Int[]
+  active   Boolean   @default(true)
+  requests Request[]
+}
+
+/// A consultation request for a pet. One open request per owner and pet name.
+model Request {
+  id        String        @id @default(cuid())
+  reqNo     Int           @unique @default(autoincrement())
+  owner     String
+  email     String
+  phone     String
+  petName   String
+  species   String
+  petBirth  DateTime?     @db.Date
+  reason    String
+  vetId     String?
+  vet       Vet?          @relation(fields: [vetId], references: [id], onDelete: SetNull)
+  day       DateTime      @db.Date
+  part      String
+  note      String?
+  triage    String?
+  status    RequestStatus @default(NEW)
+  locale    String        @default("en")
+  createdAt DateTime      @default(now())
+
+  @@index([status, createdAt])
+}

@@ -1,0 +1,292 @@
+{
+  "skip": "Aller au contenu",
+  "nav": {
+    "language": "Langue",
+    "admin": "Connexion équipe",
+    "care": "Soins",
+    "team": "Nos vétérinaires",
+    "appointment": "Demander une visite",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Notice de confidentialité (espace réservé)",
+    "demo": "Pootjes est une démo de portfolio. Vétérinaires, conseils et calendriers sont fictifs et ne remplacent pas un vrai avis vétérinaire."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "invalid": "E-mail ou mot de passe incorrect.",
+    "demoHint": "Comptes démo : owner@vetshow.demo ou reception@vetshow.demo, mot de passe demo1234"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "body": "Votre message",
+    "bodyHint": "Au moins 10 caractères.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi…",
+    "privacy": "Nous gardons votre nom, e-mail et message uniquement pour vous répondre.",
+    "thanksTitle": "Merci !",
+    "thanks": "Votre message est bien reçu. Nous répondons sous deux jours ouvrables.",
+    "lead": "Questions sur l'alimentation, la pension ou un animal non listé. Pour un animal malade, utilisez la vérification des symptômes ou appelez la ligne d'urgence."
+  },
+  "conterr": {
+    "INVALID": "Vérifiez le formulaire : un nom, un e-mail valide, un sujet et un message d'au moins 10 caractères.",
+    "SPAM": "Votre message ressemble à du spam et n'a pas été envoyé.",
+    "TOO_MANY": "Trop de messages de cet e-mail aujourd'hui.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "messages": "Messages",
+      "activity": "Activité",
+      "signOut": "Se déconnecter",
+      "requests": "Demandes",
+      "vets": "Vétérinaires"
+    },
+    "forbidden": "Vous n'avez pas accès à cette page.",
+    "done": "Enregistré.",
+    "save": "Enregistrer",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "open": "Ouvrir",
+    "empty": "Rien ici pour le moment.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Marquer traité",
+      "reopen": "Rouvrir"
+    },
+    "activity": {
+      "title": "Historique d'activité"
+    },
+    "errors": {
+      "INVALID": "Vérifiez la saisie.",
+      "NOT_FOUND": "Cet élément n'existe pas.",
+      "DUPLICATE": "Cela existe déjà.",
+      "SPAM": "Rejeté comme spam.",
+      "TOO_MANY": "Trop de demandes.",
+      "BAD_STATE": "Ce n'est pas possible dans l'état actuel.",
+      "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "new": "Nouvelles demandes",
+      "contacted": "Contactées",
+      "booked": "Planifiées",
+      "vets": "Vétérinaires actifs"
+    },
+    "rq": {
+      "title": "Demandes de visite",
+      "statusLabel": "Statut",
+      "status": {
+        "NEW": "Nouvelle",
+        "CONTACTED": "Contactée",
+        "BOOKED": "Planifiée",
+        "DECLINED": "Refusée"
+      },
+      "to": {
+        "CONTACTED": "Marquer comme contactée",
+        "BOOKED": "Marquer comme planifiée",
+        "DECLINED": "Refuser"
+      },
+      "any": "n'importe quel vétérinaire",
+      "pet": "Animal",
+      "triage": "Vérification des symptômes"
+    },
+    "vt": {
+      "title": "Vétérinaires",
+      "new": "Ajouter un vétérinaire",
+      "name": "Nom",
+      "roleEn": "Fonction (anglais)",
+      "roleNl": "Fonction (néerlandais)",
+      "roleFr": "Fonction (français)",
+      "bioEn": "Bio (anglais)",
+      "bioNl": "Bio (néerlandais)",
+      "bioFr": "Bio (français)",
+      "species": "Soigne",
+      "weekdays": "Travaille le",
+      "active": "Travaille ici"
+    }
+  },
+  "meta": {
+    "homeTitle": "Clinique vétérinaire Pootjes Louvain – ouvert maintenant ?",
+    "homeDesc": "Clinique vétérinaire de démonstration : voyez si nous sommes ouverts, évaluez l'urgence des symptômes, planifiez les vaccins et demandez une visite.",
+    "careTitle": "Vérification des symptômes et plan de vaccination – Pootjes",
+    "careDesc": "Quelle urgence ? Et quand est le prochain vaccin de votre animal ?",
+    "teamTitle": "Nos vétérinaires – Pootjes",
+    "teamDesc": "Les vétérinaires, les animaux qu'ils soignent et leurs jours de travail.",
+    "appointmentTitle": "Demander une visite – Pootjes",
+    "appointmentDesc": "Parlez-nous de votre animal et choisissez un jour ; la réception confirme."
+  },
+  "demoBanner": "Site de démonstration – clinique fictive. Les demandes sont gratuites dans cette démo et le numéro d'urgence n'est pas réel.",
+  "privacy": {
+    "title": "Notice de confidentialité (espace réservé)",
+    "p1": "Ceci est un site de démonstration. Remplacez ce texte par votre véritable notice de confidentialité avant la mise en ligne.",
+    "p2": "Une demande de visite conserve votre nom, e-mail, téléphone, le nom, l'espèce et la date de naissance de l'animal et les symptômes cochés, uniquement pour que la réception puisse répondre. Les données de démo sont effacées lors de la réinitialisation.",
+    "p3": "Aucun cookie de suivi n'est utilisé et aucune donnée de paiement n'est collectée."
+  },
+  "day": {
+    "1": "Lundi",
+    "2": "Mardi",
+    "3": "Mercredi",
+    "4": "Jeudi",
+    "5": "Vendredi",
+    "6": "Samedi",
+    "7": "Dimanche"
+  },
+  "open": {
+    "now": "Ouvert maintenant",
+    "until": "jusqu'à {time}",
+    "closed": "Consultations fermées",
+    "next": "Ouvre {when}",
+    "today": "aujourd'hui à {time}",
+    "on": "{day} à {time}",
+    "hoursTitle": "Heures de consultation",
+    "hoursMonFri": "Du lundi au vendredi : 8 h–12 h et 13 h–19 h",
+    "hoursSat": "Samedi : 9 h–16 h",
+    "hoursClosed": "Fermé le dimanche et les jours fériés. La ligne d'urgence est toujours ouverte."
+  },
+  "emergency": {
+    "title": "Ligne d'urgence, 24 h sur 24",
+    "number": "+32 15 55 01 01",
+    "text": "Appelez avant de partir : nous préparons l'équipe et vous disons quoi faire en chemin."
+  },
+  "home": {
+    "kicker": "Clinique vétérinaire · Louvain",
+    "title": "C'est urgent ? Nous vous aidons à décider.",
+    "lead": "Cochez les symptômes de votre animal et voyez leur urgence, planifiez les vaccins dès la naissance et demandez une visite un jour où le bon vétérinaire travaille.",
+    "cta": "Demander une visite",
+    "ctaCare": "Vérifier les symptômes",
+    "speciesTitle": "Qui nous soignons",
+    "teamTitle": "Nos vétérinaires"
+  },
+  "care": {
+    "title": "Outils de soins",
+    "lead": "Des outils basés sur un jeu de règles fictif. Ils ne remplacent jamais un vétérinaire.",
+    "species": "Espèce",
+    "symptomTitle": "Quelle urgence ?",
+    "symptoms": "Que remarquez-vous ?",
+    "birth": "Date de naissance (facultatif)",
+    "score": "Total : {n}",
+    "callNow": "Appelez la ligne d'urgence maintenant.",
+    "vaccineTitle": "Plan de vaccination",
+    "vaccineBirth": "Date de naissance",
+    "last": "Date du dernier vaccin (facultatif)",
+    "noPlan": "Les oiseaux et reptiles n'ont pas de vaccins de routine. Demandez conseil à un vétérinaire.",
+    "invalidDate": "Saisissez une date de naissance valide dans le passé.",
+    "book": "Demander une visite"
+  },
+  "cstate": {
+    "DONE": "Fait",
+    "OVERDUE": "En retard",
+    "UPCOMING": "À venir"
+  },
+  "tm": {
+    "title": "Nos vétérinaires",
+    "lead": "Chaque vétérinaire travaille certains jours et soigne certains animaux. Choisissez-en un lors de la demande, ou laissez la réception choisir.",
+    "days": "Travaille le",
+    "treats": "Soigne"
+  },
+  "ap": {
+    "title": "Demander une visite",
+    "lead": "Il s'agit d'une demande : la réception confirme l'heure par téléphone ou e-mail. En cas d'urgence, appelez la ligne d'urgence.",
+    "species": "Espèce",
+    "petName": "Nom de l'animal",
+    "petBirth": "Date de naissance (facultatif)",
+    "reason": "Motif de la visite",
+    "symptoms": "Un de ces signes ? (facultatif)",
+    "vet": "Vétérinaire",
+    "anyVet": "N'importe quel vétérinaire qui soigne cet animal",
+    "date": "Jour",
+    "dateNote": "À partir de demain, jusqu'à 45 jours. Fermé le dimanche et les jours fériés.",
+    "part": "Moment de la journée",
+    "MORNING": "Matin",
+    "AFTERNOON": "Après-midi",
+    "note": "Autre chose ? (facultatif)",
+    "owner": "Votre nom",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "submit": "Envoyer la demande",
+    "submitting": "Envoi…",
+    "privacy": "Nous n'utilisons vos données que pour répondre à cette demande.",
+    "hp": "Laissez ce champ vide",
+    "emergencyBlock": "Ces signes sont une urgence. Appelez la ligne d'urgence au lieu de réserver en ligne.",
+    "thanksTitle": "Demande reçue",
+    "thanksText": "Merci. La réception confirmera la visite par téléphone ou e-mail."
+  },
+  "aperr": {
+    "INVALID": "Vérifiez le formulaire : espèce, nom de l'animal, motif, jour, votre nom, e-mail et téléphone.",
+    "EMERGENCY": "Ces signes sont une urgence : appelez la ligne d'urgence maintenant. Nous ne pouvons pas réserver cela en ligne.",
+    "NO_VET_FOR_SPECIES": "Nous n'avons pas de vétérinaire pour cet animal pour le moment. Appelez-nous.",
+    "VET_DOES_NOT_TREAT": "Ce vétérinaire ne soigne pas cet animal.",
+    "BAD_DAY_FOR_VET": "Ce vétérinaire ne travaille pas ce jour-là. Choisissez un autre jour ou laissez la réception choisir.",
+    "BAD_DATE": "Aucun vétérinaire pour cet animal ne travaille ce jour-là, ou c'est trop tôt, trop loin ou un jour fermé.",
+    "DUPLICATE": "Il existe déjà une demande ouverte pour cet animal. La réception vous contactera.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "TOO_MANY": "Trop de demandes pour cet e-mail aujourd'hui. Réessayez demain.",
+    "generic": "Une erreur est survenue. Réessayez."
+  },
+  "sp": {
+    "DOG": "Chien",
+    "CAT": "Chat",
+    "RABBIT": "Lapin",
+    "BIRD": "Oiseau",
+    "REPTILE": "Reptile"
+  },
+  "reason": {
+    "CHECKUP": "Contrôle",
+    "VACCINATION": "Vaccination",
+    "ILLNESS": "Mon animal semble malade",
+    "SURGERY": "Chirurgie ou stérilisation",
+    "OTHER": "Autre chose"
+  },
+  "sym": {
+    "BREATHING": "Difficulté à respirer",
+    "COLLAPSE": "Effondré ou inconscient",
+    "SEIZURE": "Crise convulsive",
+    "BLEEDING": "Saignement important",
+    "POISON": "A peut-être mangé du poison ou du chocolat",
+    "TRAUMA": "Heurté par une voiture ou grosse chute",
+    "BLOAT": "Ventre gonflé et dur (chiens)",
+    "STRAINING": "Efforts pour uriner, peu ou pas d'urine (chats)",
+    "RABBIT_NOT_EATING": "Ne mange plus depuis plus de 12 heures (lapins)",
+    "VOMITING": "Vomissements répétés",
+    "DIARRHEA": "Diarrhée",
+    "LETHARGY": "Anormalement fatigué ou caché",
+    "NOT_EATING": "Ne mange pas depuis un jour",
+    "LIMPING": "Boite",
+    "COUGH": "Tousse",
+    "EYE": "Œil rouge ou qui coule",
+    "ITCHING": "Démangeaisons",
+    "EAR": "Secoue la tête ou oreilles malodorantes",
+    "LUMP": "Une nouvelle boule"
+  },
+  "vac": {
+    "PUPPY_1": "Premier vaccin du chiot",
+    "PUPPY_2": "Deuxième vaccin du chiot",
+    "PUPPY_3": "Troisième vaccin du chiot",
+    "KITTEN_1": "Premier vaccin du chaton",
+    "KITTEN_2": "Deuxième vaccin du chaton",
+    "FIRST": "Premier vaccin du lapin (myxomatose et VHD)",
+    "BOOSTER_1Y": "Rappel à un an",
+    "ANNUAL": "Rappel annuel"
+  },
+  "adv": {
+    "EMERGENCY": "Urgence : appelez maintenant ou venez",
+    "SAME_DAY": "Consultez un vétérinaire aujourd'hui",
+    "VISIT": "Prenez rendez-vous dans les prochains jours",
+    "ROUTINE": "Signalez-le lors de la prochaine visite de routine",
+    "NONE": "Aucun symptôme choisi"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "language": "Language",
+    "admin": "Staff login",
+    "care": "Pet care tools",
+    "team": "Our vets",
+    "appointment": "Request a visit",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy notice (placeholder)",
+    "demo": "Pootjes is a portfolio demo. Vets, advice and schedules are fictional and no substitute for real veterinary advice."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "home": "Back to home"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalid": "Wrong email or password.",
+    "demoHint": "Demo accounts: owner@vetshow.demo or reception@vetshow.demo, password demo1234"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Your name",
+    "email": "Email",
+    "topic": "Topic",
+    "body": "Your message",
+    "bodyHint": "At least 10 characters.",
+    "hp": "Leave this field empty",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "privacy": "We keep your name, email and message only to answer you.",
+    "thanksTitle": "Thank you!",
+    "thanks": "Your message is in. We reply within two working days.",
+    "lead": "Questions about food, boarding or a pet we do not list. For a sick animal use the symptom check or call the emergency line."
+  },
+  "conterr": {
+    "INVALID": "Please check the form: a name, a valid email, a topic and a message of at least 10 characters.",
+    "SPAM": "Your message looks like spam and was not sent.",
+    "TOO_MANY": "Too many messages from this email today.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "messages": "Messages",
+      "activity": "Activity",
+      "signOut": "Sign out",
+      "requests": "Requests",
+      "vets": "Vets"
+    },
+    "forbidden": "You do not have access to this page.",
+    "done": "Saved.",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "open": "Open",
+    "empty": "Nothing here yet.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Mark handled",
+      "reopen": "Reopen"
+    },
+    "activity": {
+      "title": "Activity history"
+    },
+    "errors": {
+      "INVALID": "Please check the input.",
+      "NOT_FOUND": "That item does not exist.",
+      "DUPLICATE": "That already exists.",
+      "SPAM": "Rejected as spam.",
+      "TOO_MANY": "Too many requests.",
+      "BAD_STATE": "That is not possible in the current state.",
+      "FORBIDDEN": "You are not allowed to do that."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "new": "New requests",
+      "contacted": "Contacted",
+      "booked": "Booked",
+      "vets": "Active vets"
+    },
+    "rq": {
+      "title": "Visit requests",
+      "statusLabel": "Status",
+      "status": {
+        "NEW": "New",
+        "CONTACTED": "Contacted",
+        "BOOKED": "Booked",
+        "DECLINED": "Declined"
+      },
+      "to": {
+        "CONTACTED": "Mark contacted",
+        "BOOKED": "Mark booked",
+        "DECLINED": "Decline"
+      },
+      "any": "any vet",
+      "pet": "Pet",
+      "triage": "Symptom check"
+    },
+    "vt": {
+      "title": "Vets",
+      "new": "Add a vet",
+      "name": "Name",
+      "roleEn": "Role (English)",
+      "roleNl": "Role (Dutch)",
+      "roleFr": "Role (French)",
+      "bioEn": "Bio (English)",
+      "bioNl": "Bio (Dutch)",
+      "bioFr": "Bio (French)",
+      "species": "Treats",
+      "weekdays": "Works on",
+      "active": "Works here"
+    }
+  },
+  "meta": {
+    "homeTitle": "Pootjes Veterinary Clinic Leuven – open now?",
+    "homeDesc": "Demo veterinary clinic: see if we are open, check how urgent your pet's symptoms are, plan its vaccinations and request a visit.",
+    "careTitle": "Symptom check and vaccination plan – Pootjes",
+    "careDesc": "How urgent is it? And when is your pet's next vaccination due?",
+    "teamTitle": "Our vets – Pootjes",
+    "teamDesc": "The vets, the animals they treat and the days they work.",
+    "appointmentTitle": "Request a visit – Pootjes",
+    "appointmentDesc": "Tell us about your pet and pick a day; reception confirms."
+  },
+  "demoBanner": "Demo website – fictional clinic. Requests are free in this demo and the emergency number is not real.",
+  "privacy": {
+    "title": "Privacy notice (placeholder)",
+    "p1": "This is a demo website. Replace this text with your real privacy notice before going live.",
+    "p2": "A visit request stores your name, email, phone, your pet's name, species and birth date, and the symptoms you ticked, only so reception can answer. Demo data is wiped when the demo is reset.",
+    "p3": "No cookies are used for tracking and no payment details are collected."
+  },
+  "day": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday",
+    "7": "Sunday"
+  },
+  "open": {
+    "now": "Open now",
+    "until": "until {time}",
+    "closed": "Consultations closed now",
+    "next": "Opens {when}",
+    "today": "today at {time}",
+    "on": "{day} at {time}",
+    "hoursTitle": "Consultation hours",
+    "hoursMonFri": "Monday to Friday: 08:00–12:00 and 13:00–19:00",
+    "hoursSat": "Saturday: 09:00–16:00",
+    "hoursClosed": "Closed on Sundays and public holidays. The emergency line is always open."
+  },
+  "emergency": {
+    "title": "Emergency line, 24 hours a day",
+    "number": "+32 15 55 01 01",
+    "text": "Call before you drive: we prepare the team and tell you what to do on the way."
+  },
+  "home": {
+    "kicker": "Veterinary clinic · Leuven",
+    "title": "Is it urgent? We help you decide.",
+    "lead": "Tick your pet's symptoms and see how urgent they are, plan the vaccinations from its birth date, and request a visit on a day the right vet works.",
+    "cta": "Request a visit",
+    "ctaCare": "Symptom check",
+    "speciesTitle": "Who we treat",
+    "teamTitle": "Our vets"
+  },
+  "care": {
+    "title": "Pet care tools",
+    "lead": "Guides based on a fictional demo rule set. They never replace a vet.",
+    "species": "Species",
+    "symptomTitle": "How urgent is it?",
+    "symptoms": "What do you notice?",
+    "birth": "Date of birth (optional)",
+    "score": "Total: {n}",
+    "callNow": "Call the emergency line now.",
+    "vaccineTitle": "Vaccination plan",
+    "vaccineBirth": "Date of birth",
+    "last": "Date of the last shot (optional)",
+    "noPlan": "Birds and reptiles have no routine vaccines. Ask a vet about check-ups.",
+    "invalidDate": "Enter a valid date of birth in the past.",
+    "book": "Request a visit"
+  },
+  "cstate": {
+    "DONE": "Done",
+    "OVERDUE": "Overdue",
+    "UPCOMING": "Coming up"
+  },
+  "tm": {
+    "title": "Our vets",
+    "lead": "Each vet works on fixed days and treats certain animals. Pick one when you request a visit, or let reception choose.",
+    "days": "Works on",
+    "treats": "Treats"
+  },
+  "ap": {
+    "title": "Request a visit",
+    "lead": "This is a request: reception confirms the time by phone or email. For an emergency, call the emergency line instead.",
+    "species": "Species",
+    "petName": "Pet's name",
+    "petBirth": "Date of birth (optional)",
+    "reason": "Reason for the visit",
+    "symptoms": "Any of these? (optional)",
+    "vet": "Vet",
+    "anyVet": "Any vet who treats this animal",
+    "date": "Day",
+    "dateNote": "From tomorrow, up to 45 days. Closed on Sundays and public holidays.",
+    "part": "Part of the day",
+    "MORNING": "Morning",
+    "AFTERNOON": "Afternoon",
+    "note": "Anything else? (optional)",
+    "owner": "Your name",
+    "email": "Email",
+    "phone": "Phone",
+    "submit": "Send request",
+    "submitting": "Sending…",
+    "privacy": "We only use your details to answer this request.",
+    "hp": "Leave this field empty",
+    "emergencyBlock": "These signs are an emergency. Please call the emergency line instead of booking online.",
+    "thanksTitle": "Request received",
+    "thanksText": "Thank you. Reception will confirm the visit by phone or email."
+  },
+  "aperr": {
+    "INVALID": "Please check the form: species, pet name, reason, day, your name, email and phone.",
+    "EMERGENCY": "These signs are an emergency: please call the emergency line now. We cannot book this online.",
+    "NO_VET_FOR_SPECIES": "We have no vet for this animal at the moment. Please call us.",
+    "VET_DOES_NOT_TREAT": "That vet does not treat this animal.",
+    "BAD_DAY_FOR_VET": "That vet does not work on that day. Pick another day or let reception choose.",
+    "BAD_DATE": "No vet for this animal works on that day, or it is too soon, too far ahead or a closed day.",
+    "DUPLICATE": "There is already an open request for this pet. Reception will contact you.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "TOO_MANY": "Too many requests from this email today. Try again tomorrow.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "sp": {
+    "DOG": "Dog",
+    "CAT": "Cat",
+    "RABBIT": "Rabbit",
+    "BIRD": "Bird",
+    "REPTILE": "Reptile"
+  },
+  "reason": {
+    "CHECKUP": "Check-up",
+    "VACCINATION": "Vaccination",
+    "ILLNESS": "My pet seems ill",
+    "SURGERY": "Surgery or neutering",
+    "OTHER": "Something else"
+  },
+  "sym": {
+    "BREATHING": "Struggling to breathe",
+    "COLLAPSE": "Collapsed or unconscious",
+    "SEIZURE": "Seizure or fits",
+    "BLEEDING": "Heavy bleeding",
+    "POISON": "May have eaten poison or chocolate",
+    "TRAUMA": "Hit by a car or a bad fall",
+    "BLOAT": "Swollen, hard belly (dogs)",
+    "STRAINING": "Straining to pee, little or no urine (cats)",
+    "RABBIT_NOT_EATING": "Not eating for over 12 hours (rabbits)",
+    "VOMITING": "Repeated vomiting",
+    "DIARRHEA": "Diarrhoea",
+    "LETHARGY": "Unusually tired or hiding",
+    "NOT_EATING": "Not eating for a day",
+    "LIMPING": "Limping",
+    "COUGH": "Coughing",
+    "EYE": "Red or runny eye",
+    "ITCHING": "Itching or scratching",
+    "EAR": "Shaking head or smelly ears",
+    "LUMP": "A new lump"
+  },
+  "vac": {
+    "PUPPY_1": "First puppy shot",
+    "PUPPY_2": "Second puppy shot",
+    "PUPPY_3": "Third puppy shot",
+    "KITTEN_1": "First kitten shot",
+    "KITTEN_2": "Second kitten shot",
+    "FIRST": "First rabbit shot (myxomatosis and RHD)",
+    "BOOSTER_1Y": "Booster at one year",
+    "ANNUAL": "Yearly booster"
+  },
+  "adv": {
+    "EMERGENCY": "Emergency: call now or come in",
+    "SAME_DAY": "See a vet today",
+    "VISIT": "Book a visit in the next days",
+    "ROUTINE": "Mention it at the next routine visit",
+    "NONE": "No symptoms picked"
+  }
+}
